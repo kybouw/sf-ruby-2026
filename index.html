@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>What I learned at SF Ruby 2026</title>
+<link rel="icon" href="assets/logo8bit-mascot.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="stage" data-theme="sky">
+  <div class="backdrop sky"></div>
+  <div class="backdrop night"></div>
+  <div class="backdrop cave"></div>
+  <div class="scenery" aria-hidden="true">
+    <div class="layer far"><img src="assets/px-cloud.png" style="left:40px;top:230px;width:136px"><img src="assets/px-cloud-md.png" style="left:1160px;top:200px;width:192px"><img src="assets/px-cloud.png" style="left:1500px;top:250px;width:136px"><img src="assets/px-cloud-md.png" style="left:1830px;top:210px;width:192px"></div>
+    <div class="layer near"><img src="assets/px-cloud-lg.png" style="left:-60px;top:330px;width:288px"><img src="assets/px-cloud-lg.png" style="left:1120px;top:400px;width:288px"><img src="assets/px-cloud-lg.png" style="left:1900px;top:300px;width:288px"><img src="assets/px-cloud-lg.png" style="left:2700px;top:380px;width:288px"></div>
+  </div>
+  <div class="ground"></div>
+
+  <section class="slide" id="title" data-title="Title" data-seconds="20">
+    <img class="logo bob" src="assets/logo8bit-transparent.png" alt="San Francisco Ruby Conference '26 logo">
+    <div class="title-text">
+      <h1>What I<br>learned at<br>SF Ruby<br>2026</h1>
+      <p class="plate blue">From someone who doesn't write Ruby</p>
+    </div>
+    <aside class="notes"><ul>
+      <li>I went to SF Ruby a few weeks ago. I don't write Ruby.</li>
+      <li>I went to see how another community is thinking about software development, especially with AI.</li>
+    </ul></aside>
+  </section>
+
+  <section class="slide" id="thesis" data-title="Thesis: code got cheap" data-seconds="25" data-steps="1">
+    <div class="rain" aria-hidden="true">
+      <i data-sprite="ruby" data-px="5" style="left:70px;--d:0s"></i><i data-sprite="ruby" data-px="5" style="left:190px;--d:-2.1s"></i><i data-sprite="ruby" data-px="5" style="left:310px;--d:-.9s"></i><i data-sprite="ruby" data-px="5" style="left:430px;--d:-3.2s"></i><i data-sprite="ruby" data-px="5" style="left:550px;--d:-1.5s"></i><i data-sprite="ruby" data-px="5" style="left:670px;--d:-2.7s"></i><i data-sprite="ruby" data-px="5" style="left:790px;--d:-.4s"></i><i data-sprite="ruby" data-px="5" style="left:910px;--d:-3.6s"></i><i data-sprite="ruby" data-px="5" style="left:1030px;--d:-1.9s"></i><i data-sprite="ruby" data-px="5" style="left:1150px;--d:-1.1s"></i>
+    </div>
+    <h2 class="huge">AI made<br>code cheap</h2>
+    <div class="reveal thesis-cards">
+      <p class="plate blue">So now the hard part is</p>
+      <div class="row"><span class="plate gold">Direction</span><span class="plate gold">Context</span><span class="plate gold">Verification</span></div>
+    </div>
+    <aside class="notes"><ul>
+      <li>Very different talks kept landing on the same idea.</li>
+      <li>AI made writing code cheap. <b>[next]</b></li>
+      <li>The hard part is everything around the code: giving direction, supplying context, verifying the result.</li>
+    </ul></aside>
+  </section>
+
+  <section class="slide" id="direction" data-title="Direction: strong opinions help AI" data-seconds="35">
+    <h2>Strong opinions help AI</h2>
+    <div class="lane lane-a"><span class="tag">Many choices</span>
+      <b class="q" style="left:330px;top:22px">?</b><b class="q" style="left:500px;top:96px">?</b><b class="q" style="left:670px;top:22px">?</b><b class="q" style="left:840px;top:96px">?</b>
+      <i class="wander" data-sprite="robot" data-px="5"></i>
+      <i class="goal" data-sprite="flag" data-px="7"></i>
+    </div>
+    <div class="lane lane-b"><span class="tag">One convention</span>
+      <div class="rail"></div>
+      <div class="ride"><i data-sprite="robot" data-px="5"></i><i data-sprite="cart" data-px="5"></i></div>
+      <i class="goal" data-sprite="flag" data-px="7"></i>
+    </div>
+    <p class="caption">Even cheaper models land in the right spot</p>
+    <aside class="notes"><ul>
+      <li>Rails has one conventional way to do most things. Designed for humans, but it helps models too.</li>
+      <li>Fewer choices to reason through, so even cheaper models land in the right spot.</li>
+      <li>AI is bad at taste and style. A framework or a team has to supply them.</li>
+    </ul></aside>
+  </section>
+
+  <section class="slide" id="spicy" data-title="A spicy claim about types" data-seconds="15">
+    <h2>A spicy claim</h2>
+    <div class="dragon bob"><img src="assets/see_you_2027_dragon.png" alt="Pixel dragon holding a sign"><p>Models didn't benefit from types</p></div>
+    <aside class="notes"><ul>
+      <li>One speaker's claim: models didn't benefit from types.</li>
+      <li>Fun to argue about if you write TypeScript.</li>
+    </ul></aside>
+  </section>
+
+  <section class="slide" id="context" data-title="Context: habits for working with AI" data-seconds="30">
+    <h2>Working with AI</h2>
+    <div class="slots">
+      <div class="panel" style="--i:0"><i data-sprite="blocks" data-px="8"></i><p>Never start from scratch</p></div>
+      <div class="panel" style="--i:1"><span class="stack"><i data-sprite="copy" data-px="8"></i><i data-sprite="cross" data-px="8"></i></span><p>Refuse to copy &amp; paste</p></div>
+      <div class="panel" style="--i:2"><i data-sprite="door" data-px="8"></i><p>Work with the door open</p></div>
+      <div class="panel" style="--i:3"><i data-sprite="coin" data-px="9"></i><p>Maximize return on attention</p></div>
+    </div>
+    <aside class="notes"><ul>
+      <li>The second theme is context. These are working habits I liked.</li>
+      <li>Never start from scratch. Refuse to copy and paste. Work with the door open. Maximize return on attention.</li>
+      <li>Pick one or two to talk about. Don't read all four.</li>
+      <li><b>Return on attention:</b> "AI can generate more than I can ever read, so the limit now is my attention. Before I dig into something, I try to ask: is this the best place to spend it? Five minutes on a clear plan usually beats an hour cleaning up the result."</li>
+    </ul></aside>
+  </section>
+
+  <section class="slide" id="multiplayer" data-title="Context: multiplayer AI" data-seconds="25">
+    <h2>Multiplayer AI</h2>
+    <p class="caption top">More people, better outcome</p>
+    <div class="party">
+      <div class="prize"><i data-sprite="ruby" data-px="12"></i></div>
+      <i class="host" data-sprite="robot" data-px="9"></i>
+      <div class="player" style="left:120px;--i:0"><b>P1</b><i data-sprite="person" data-px="8"></i></div>
+      <div class="player" style="left:310px;--i:1"><b>P2</b><i data-sprite="person" data-px="8" data-swap="C:#1f5eff,c:#0b2f9c,H:#1b1b24,S:#a86a42,s:#6d3c22"></i></div>
+      <div class="player" style="left:874px;--i:2"><b>P3</b><i data-sprite="person" data-px="8" data-swap="C:#16a34a,c:#0c5a28,H:#d98b2b"></i></div>
+      <div class="player" style="left:1064px;--i:3"><b>P4</b><i data-sprite="person" data-px="8" data-swap="C:#f7c800,c:#b98a00,H:#3a2018,S:#d79a68,s:#8d5230"></i></div>
+    </div>
+    <aside class="notes"><ul>
+      <li>"Multiplayer AI" came from the Superconductor talk.</li>
+      <li>The idea: adding more people to an AI session improves the outcome.</li>
+    </ul></aside>
+  </section>
+
+  <section class="slide" id="verification" data-title="Verification: review is the bottleneck" data-seconds="15">
+    <h2>Code review is<br>the bottleneck</h2>
+    <div class="factory">
+      <span class="tag" style="left:70px;top:0">Code</span><span class="tag" style="left:1040px;top:150px">Shipped</span>
+      <div class="pile">
+        <i data-sprite="ruby" data-px="6" style="left:170px;top:104px"></i><i data-sprite="ruby" data-px="6" style="left:270px;top:104px"></i><i data-sprite="ruby" data-px="6" style="left:370px;top:104px"></i><i data-sprite="ruby" data-px="6" style="left:470px;top:104px"></i><i data-sprite="ruby" data-px="6" style="left:570px;top:104px"></i>
+        <i data-sprite="ruby" data-px="6" style="left:320px;top:40px"></i><i data-sprite="ruby" data-px="6" style="left:420px;top:40px"></i><i data-sprite="ruby" data-px="6" style="left:520px;top:40px"></i>
+      </div>
+      <div class="queue"><i data-sprite="ruby" data-px="6"></i><i data-sprite="ruby" data-px="6"></i><i data-sprite="ruby" data-px="6"></i><i data-sprite="ruby" data-px="6"></i><i data-sprite="ruby" data-px="6"></i><i data-sprite="ruby" data-px="6"></i><i data-sprite="ruby" data-px="6"></i><i data-sprite="ruby" data-px="6"></i></div>
+      <div class="out"><i data-sprite="ruby" data-px="6"></i><i data-sprite="check" data-px="5"></i></div>
+      <div class="belt"></div>
+      <div class="gate"><b>Review</b></div>
+      <i class="reviewer" data-sprite="person" data-px="7" data-swap="C:#1f5eff,c:#0b2f9c"></i>
+    </div>
+    <aside class="notes"><ul>
+      <li>Third theme, and the biggest one: verification.</li>
+      <li>Code review is now the bottleneck.</li>
+      <li>Next is one team's answer to it.</li>
+    </ul></aside>
+  </section>
+
+  <section class="slide" id="shrek" data-title="Verification: SHREK" data-seconds="30">
+    <h2 class="shrek-title">SHREK</h2>
+    <p class="caption shrek-name">Safe Heuristic Review Engine for Kode</p>
+    <div class="flow">
+      <div class="frame"></div>
+      <div class="wire" style="left:150px;width:370px"></div><div class="wire" style="left:900px;width:120px"></div>
+      <div class="bus" style="left:484px"></div><div class="bus" style="left:936px"></div>
+      <i class="packet" data-sprite="ruby" data-px="4"></i>
+      <i class="split" data-sprite="ruby" data-px="3" style="--row:-2"></i>
+      <i class="split" data-sprite="ruby" data-px="3" style="--row:-1"></i>
+      <i class="split" data-sprite="ruby" data-px="3" style="--row:0"></i>
+      <i class="split" data-sprite="ruby" data-px="3" style="--row:1"></i>
+      <i class="split" data-sprite="ruby" data-px="3" style="--row:2"></i>
+      <div class="verdict"><i data-sprite="ruby" data-px="4"></i><i data-sprite="check" data-px="4"></i></div>
+      <div class="stop" style="left:40px;width:170px"><i data-sprite="robot" data-px="5"></i>Author</div>
+      <div class="stop" style="left:270px;width:120px">PR</div>
+      <div class="layer-box" style="--row:-2">Problem statement</div>
+      <div class="layer-box" style="--row:-1">Intent</div>
+      <div class="layer-box hot" style="--row:0">Safety</div>
+      <div class="layer-box" style="--row:1">Logic</div>
+      <div class="layer-box" style="--row:2">Codebase practice</div>
+      <div class="stop" style="left:1010px;width:190px"><i data-sprite="check" data-px="8"></i>Review</div>
+    </div>
+    <div class="facts"><p>Independent of the authoring agent</p><p>Enabled only after repository-specific backtesting</p></div>
+    <p class="credit shrek-credit">Diagram redrawn from <a href="https://sfruby.com/videos/?v=1fE5jYEPPCI" target="_blank" rel="noopener">"Who Watches the Agents?"</a> by Ryan Sherlock, Fin</p>
+    <aside class="notes"><ul>
+      <li>From the keynote "Who Watches the Agents? Closing the Rails Loop from Code to Customers" by Ryan Sherlock, Fin.</li>
+      <li>SHREK = Safe Heuristic Review Engine for Kode.</li>
+      <li>Five separate checks run on the PR, then feed one review: problem statement, intent, safety, logic, codebase practice.</li>
+      <li>It's independent of the agent that wrote the code, and only turned on after backtesting on that repository.</li>
+    </ul></aside>
+  </section>
+
+  <section class="slide" id="quality" data-title="Verification: the quality loop" data-seconds="25">
+    <h2>Watching doesn't scale</h2>
+    <div class="loop">
+      <div class="track"></div>
+      <div class="node" style="left:0;top:0"><b>1 Define</b><span>what is quality?</span></div>
+      <div class="node" style="left:660px;top:0"><b>2 Observe</b><span>traces and metrics</span></div>
+      <div class="node" style="left:660px;top:270px"><b>3 Investigate</b><span>what did the agent use?</span></div>
+      <div class="node" style="left:0;top:270px"><b>4 Track</b><span>did quality improve?</span></div>
+      <i class="runner" data-sprite="coin" data-px="6"></i>
+      <i class="center" data-sprite="robot" data-px="8"></i>
+    </div>
+    <aside class="notes"><ul>
+      <li>You can't watch everything an agent does, so build a loop.</li>
+      <li>Define quality, observe it, investigate when it drops, and check that it actually improved.</li>
+      <li>Make the safe path the easier path.</li>
+      <li><b>Safe path:</b> "People and agents both take the easiest route. So don't rely on everyone remembering the rules. Set things up so the easy way is also the safe way, like checks that run on their own."</li>
+    </ul></aside>
+  </section>
+
+  <section class="slide" id="metric" data-title="Verification: metrics move the failure" data-seconds="20">
+    <h2>The metric you push<br>moves the failure mode</h2>
+    <div class="whack">
+      <div class="hole" style="left:120px"><i data-sprite="bug" data-px="11" style="--d:0s"></i></div>
+      <div class="hole" style="left:500px"><i data-sprite="bug" data-px="11" style="--d:-4s"></i></div>
+      <div class="hole" style="left:880px"><i data-sprite="bug" data-px="11" style="--d:-2s"></i></div>
+      <div class="pipe" style="left:100px"></div><div class="pipe" style="left:480px"></div><div class="pipe" style="left:860px"></div>
+      <div class="slide-x"><div class="press">Metric</div></div>
+    </div>
+    <aside class="notes"><ul>
+      <li>My favorite warning: "The metric you push moves the failure mode."</li>
+      <li>Push one number down and the problem pops up somewhere else.</li>
+      <li><b>Example:</b> "Say you push an agent to raise test coverage. Coverage goes up, but now you have tests that don't really check anything. The problem didn't go away, it moved to where you weren't measuring. So when a number improves, ask what got worse."</li>
+      <li><b>Takeaway:</b> "Every decision has a trade-off, so look at more than one number before you call it a success."</li>
+    </ul></aside>
+  </section>
+
+  <section class="slide" id="engineers" data-title="Three kinds of engineer" data-seconds="35" data-steps="1">
+    <h2>Choose your engineer</h2>
+    <div class="classes">
+      <div class="panel" style="--i:0"><div class="duo"><i data-sprite="person" data-px="8"></i><i data-sprite="heart" data-px="6"></i></div><h3>Product</h3><p>Passion for the user</p></div>
+      <div class="panel" style="--i:1"><div class="duo"><i data-sprite="person" data-px="8" data-swap="C:#1f5eff,c:#0b2f9c,H:#1b1b24,S:#a86a42,s:#6d3c22"></i><i data-sprite="shield" data-px="6"></i></div><h3>High-risk</h3><p>Owns security and liability</p></div>
+      <div class="panel" style="--i:2"><div class="duo"><i data-sprite="person" data-px="8" data-swap="C:#16a34a,c:#0c5a28,H:#d98b2b"></i><i data-sprite="gear" data-px="6"></i></div><h3>Agentic platform</h3><p>How we build with AI</p></div>
+      <div class="cursor"></div>
+    </div>
+    <p class="reveal plate gold outcomes">Engineers own the outcomes</p>
+    <aside class="notes"><ul>
+      <li><b>Running long? Skip this slide.</b></li>
+      <li>One talk split software jobs into three types: product engineers (passion), high-risk engineers (responsibility), agentic platform engineers (curiosity).</li>
+      <li><b>[next]</b> Whichever you are, engineers still own the outcomes.</li>
+    </ul></aside>
+  </section>
+
+  <section class="slide" id="close" data-title="Close: I don't know" data-seconds="20" data-theme="night">
+    <div class="stars" aria-hidden="true"><img src="assets/px-sparkle.png" style="left:60px;top:36px"><img src="assets/px-sparkle.png" style="left:330px;top:300px;--d:-1s"><img src="assets/px-sparkle.png" style="left:1180px;top:220px;--d:-2s"><img src="assets/px-sparkle.png" style="left:960px;top:330px;--d:-.5s"><img src="assets/px-sparkle.png" style="left:70px;top:450px;--d:-1.6s"><img src="assets/px-sparkle.png" style="left:1190px;top:480px;--d:-2.4s"></div>
+    <h2 class="huge">"I don't know"</h2>
+    <p class="lead">said no AI ever</p>
+    <div class="abduct"><div class="ship"><div class="beam"></div><i data-sprite="ufo" data-px="9"></i></div><i class="lifted" data-sprite="robot" data-px="7"></i></div>
+    <aside class="notes"><ul>
+      <li>The weirdest talk covered UFOs and Aristotle, and had my favorite line: "'I don't know,' said no AI ever."</li>
+      <li>That's why verification matters. AI won't tell you when it's unsure, so that part is still on us.</li>
+    </ul></aside>
+  </section>
+
+  <section class="slide" id="questions" data-title="Questions menu" data-seconds="0" data-theme="cave">
+    <h2>Questions?</h2>
+    <div id="menu">
+      <button data-goto="direction">Direction</button>
+      <button data-goto="context">Context</button>
+      <button data-goto="verification">Verification</button>
+      <button data-action="bonus">Bonus level</button>
+      <button data-goto="title">Play again</button>
+    </div>
+    <div class="mine" aria-hidden="true">
+      <i class="seam" data-sprite="rock" data-px="10"></i>
+      <i class="digger" data-sprite="miner" data-px="7"></i>
+      <i class="pick" data-sprite="pickaxe" data-px="6"></i>
+      <div class="belt"></div>
+      <div class="cargo" style="--d:0s"><i data-sprite="ruby" data-px="5"></i><i data-sprite="check" data-px="4"></i></div>
+      <div class="cargo" style="--d:-2s"><i data-sprite="ruby" data-px="5"></i><i data-sprite="check" data-px="4"></i></div>
+      <div class="cargo" style="--d:-4s"><i data-sprite="ruby" data-px="5"></i><i data-sprite="check" data-px="4"></i></div>
+      <div class="cargo" style="--d:-6s"><i data-sprite="ruby" data-px="5"></i><i data-sprite="check" data-px="4"></i></div>
+      <div class="gate"><b>Verify</b></div>
+      <div class="crate">Shipped</div>
+    </div>
+    <p class="credit art-credit">Logo, mascot, dragon and cloud art &copy; 2026 SF Ruby, <a href="https://sfruby.com" target="_blank" rel="noopener">sfruby.com</a></p>
+    <div id="bonus" hidden>
+      <div class="panel"><h3>Bonus level: real-time apps</h3><p><b>AnyCable</b> Websockets in Ruby</p><p><b>CRDT</b> Conflict-free replicated data type, useful for real-time collaboration</p><small>Enter to close</small></div>
+    </div>
+    <aside class="notes"><ul>
+      <li>Up and down to pick, Enter to choose, or use the mouse. Each topic jumps back to its slide. Press End to come back here.</li>
+      <li>"Bonus level" has websockets and CRDTs, in case someone asks about real-time collaboration.</li>
+    </ul></aside>
+  </section>
+
+  <nav id="nav" aria-label="Slides"></nav>
+</main>
+<script src="sprites.js"></script>
+<script src="deck.js"></script>
+</body>
+</html>
